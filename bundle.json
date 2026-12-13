@@ -503,7 +503,7 @@
       "algorithm": "Ed25519",
       "public_key": "302a300506032b657003210064e030cd0a14c07910f48267a3136c3faf9442f241c49d00ad51fd215a61506e",
       "not_before": "2026-09-13T16:21:49.841Z",
-      "not_after": "2027-01-11T16:21:49.841Z"
+      "not_after": "2027-01-11T20:36:19.227Z"
     },
     {
       "keyId": "ced1ae093e5642d78f9406b4e257360b",
@@ -597,6 +597,13 @@
       "not_after": "2026-10-25T14:36:26.000Z"
     },
     {
+      "keyId": "f54d1f98348d4f2e93a1161f6567f5b3",
+      "algorithm": "Ed25519",
+      "public_key": "78c2f776391cae01c63a3fe71a7f5f187e5513baf86bb6be2cc2bc5e8f2af9a2",
+      "not_before": "2026-12-12T20:36:19.223Z",
+      "not_after": "2027-04-11T20:36:19.223Z"
+    },
+    {
       "keyId": "f8cca30a-4582-43ea-a871-60a464b270f4",
       "algorithm": "Ed25519",
       "public_key": "302a300506032b65700321007ec55fe57a0ddff4aa85a924a6eb01ee17ffcfebb293be350e97cac7967e8f22",
@@ -680,8 +687,8 @@
     }
   ],
   "bundle_version": 1,
-  "issued_at": "2026-12-12T15:24:06.725Z",
-  "expires_at": "2026-12-19T15:24:06.725Z",
+  "issued_at": "2026-12-13T00:53:44.024Z",
+  "expires_at": "2026-12-20T00:53:44.024Z",
   "root_key": "819f54b28ed4f39c37bd2a5837fb339ef881573b3ee46f85246ed9ad6a2e6666",
-  "root_sig": "83gQjxUan0be7qRlCHmuIJmjoBBnri78zoWndaNLi0j5LTDNQVpw5QhToXvq_2f-QZTC94732EABXXtqVOF-Aw"
+  "root_sig": "fMX6o42yAkxdwi5BNVRhw3jvf8SYzeM-MuYp4ku70mjOfrgEJm116spkYCYOOlnGBvhE6ENvQHj9DLytZwLbCA"
 }
