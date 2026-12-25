@@ -687,8 +687,8 @@
     }
   ],
   "bundle_version": 1,
-  "issued_at": "2026-12-23T09:54:58.848Z",
-  "expires_at": "2026-12-30T09:54:58.848Z",
+  "issued_at": "2026-12-25T09:55:02.158Z",
+  "expires_at": "2027-01-01T09:55:02.158Z",
   "root_key": "819f54b28ed4f39c37bd2a5837fb339ef881573b3ee46f85246ed9ad6a2e6666",
-  "root_sig": "i8uykBcFX9F9kzgHMi9KMZqIJxQD2b3insRCMr-UhSEyCWnUh_8DGJFMCqlD9kt97bmgSMhKsTzdbrgbcot8Ag"
+  "root_sig": "G3Gv3jroUS0BClaqM2-VfpOKcc6wAaSVvyLsscYSUGlEHza2FNVDy8hkscx9EfurBGbD_pq1ayuG0beCEFscDw"
 }
